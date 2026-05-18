@@ -1,4 +1,4 @@
-# Discord Event Management System
+# BSU Event Management System
 ## Overview
 This project is a Discord-based Event Management System built using JavaScript and the Discord.js library. The bot automates event organization, verification, ticket systems, RSVP management, and role-based permissions inside a Discord server.
 The system allows users to verify themselves, apply for Event Manager access, create and manage events, RSVP to events, receive reminders, and participate in event Q&A channels.
